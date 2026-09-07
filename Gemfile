@@ -6,7 +6,7 @@ gem 'google-api-client'
 gem 'google-cloud'
 gem 'googleauth'
 gem 'inifile'
-gem 'inspec-bin', '4.37.8'
+gem 'inspec-bin', '7.2.1'
 gem 'rubocop', '>= 0.77.0'
 
 
